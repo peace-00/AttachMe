@@ -105,3 +105,9 @@
   text-align: center;
   padding: 1rem;
 }
+
+.banner{
+  max-height: 500px;
+  object-fit: cover;
+  width: 100px;
+}
